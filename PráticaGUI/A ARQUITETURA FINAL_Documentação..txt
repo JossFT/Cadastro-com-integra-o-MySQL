@@ -1,0 +1,13 @@
+A ARQUITETURA FINAL:
+
+PráticaGUI/
+
+	Iniciar_Sistema.bat
+
+	ProjetoGUI_Documentação..txt
+
+bin/ 
+
+	PráticaGUI.jar 
+
+	mysql-connector-j-9.6.0.jar

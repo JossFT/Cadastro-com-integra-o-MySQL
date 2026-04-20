@@ -1,0 +1,43 @@
+1. Exportar o arquivo Executável (.JAR)
+Como você está no VS Code, o processo é bem direto através da extensão Java:
+
+No painel lateral esquerdo, vá em "Java Projects".
+
+Localize o nome do seu projeto (PráticaGUI).
+
+Clique no ícone de Export (uma setinha saindo de uma caixa) ou clique com o botão direito e selecione "Export Jar...".
+
+Seleção da Main Class: O VS Code perguntará qual classe deve iniciar o programa. Escolha a sua classe Menu.
+
+Destino: Escolha uma pasta de fácil acesso (como a Área de Trabalho).
+
+2. O "Kit de Distribuição"
+O arquivo .jar sozinho não funciona se não tiver o "combustível" dele. Para o software rodar na máquina da Elaine ou da Tatiane, você precisa garantir três coisas:
+
+JRE (Java Runtime Environment): A máquina de destino precisa ter o Java instalado (versão 17 ou superior, que é a que você está usando).
+
+Driver do MySQL: Ao exportar pelo VS Code, ele geralmente já embuti o mysql-connector-j-9.6.0.jar dentro do seu executável. Se não embutir, esse arquivo .jar do driver precisa estar na mesma pasta.
+
+Acesso ao Banco: * Se o MySQL estiver apenas no seu notebook, o software delas não vai conseguir conectar.
+
+Para um teste local, você pode instalar o MySQL na máquina delas e rodar aquele script de CREATE TABLE que usamos.
+
+Em um cenário profissional, o banco ficaria em um servidor na rede e você trocaria o localhost no seu código pelo IP desse servidor.
+
+3. Criando um Atalho (O toque profissional)
+Usuários finais não gostam de digitar comandos. Você pode criar um arquivo de lote (Windows Batch) para elas apenas clicarem duas vezes:
+
+Abra o Bloco de Notas.
+
+Digite: java -jar SeuPrograma.jar
+
+Salve como "IniciarSistema.bat" na mesma pasta do programa.
+
+4. Documentação de Entrega (O "Laudo" do Sistema)
+Como bom coordenador de laboratório, entregue um pequeno guia (pode ser um TXT):
+
+Requisito: Java 17 instalado.
+
+Banco: Rodar o script SQL anexo antes da primeira execução.
+
+Login: (Se você criou uma tela de login, informe as credenciais).
